@@ -395,5 +395,3 @@ GENIST: predicting comprehensive spatial gene expression landscapes from H&E ima
 Full citation information will be added after publication.
 
 ## License
-
-Add the project licence and author information before making the repository public.
