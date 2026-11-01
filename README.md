@@ -383,15 +383,3 @@ Training runs are created as experiments/spot/run_### or experiments/single_cell
 ## Data & model availability
 
 Raw datasets, private pathology images, H&E/Xenium files, pretrained weights, and generated tensors are not redistributed in this repository. Obtain public data from the original sources and place local files under datasets/. Do not commit patient-level or otherwise restricted data.
-
-## Citation
-
-If you use GENIST, please cite the accompanying paper:
-
-~~~text
-GENIST: predicting comprehensive spatial gene expression landscapes from H&E images using gene network context.
-~~~
-
-Full citation information will be added after publication.
-
-## License
