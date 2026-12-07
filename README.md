@@ -314,7 +314,7 @@ If extra cell-type and neighbourhood conditions are needed, run the following co
 python single_cell_datasets_processing/build_extra_condition.py ^
   --fold-dir datasets/single_cell/<sample_id>/derived_features/fold_1 ^
   --cell-type-csv datasets/single_cell/<sample_id>/raw/cell_types.csv ^
-  --k-neighbors 8
+  --k-neighbors 37
 ~~~
 
 #### 6. Train, sample, and evaluate single-cell data
