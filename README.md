@@ -150,12 +150,12 @@ python train.py ^
   --gene-order-file genes_ordered_top200_regnetwork.txt ^
   --sample-id-file samples_her2st.txt ^
   --spot-condition-sources uni conch ^
-  --slide-out SPA123 ^
+  --slide-out SPA148 ^
   --experiment-root experiments ^
   --device cuda:0
 ~~~
 
-Replace SPA123 with the held-out slide used in the experiment. To resume the newest run, add resume latest.
+Replace SPA148 with the held-out slide used in the experiment. To resume the newest run, add resume latest.
 
 ~~~bash
 python sample.py ^
@@ -164,7 +164,7 @@ python sample.py ^
   --data-path datasets/her2st ^
   --feature-root datasets/her2st/derived_features ^
   --gene-order-file genes_ordered_top200_regnetwork.txt ^
-  --slide-out SPA123 ^
+  --slide-out SPA148 ^
   --spot-condition-sources uni conch ^
   --output-dir experiments/spot/run_000/predictions ^
   --device cuda:0
@@ -179,8 +179,8 @@ python evaluate.py ^
   --data-path datasets/her2st ^
   --feature-root datasets/her2st/derived_features ^
   --gene-order-file genes_ordered_top200_regnetwork.txt ^
-  --slide-out SPA123 ^
-  --output-dir experiments/spot/run_000/evaluations/spot_spa123
+  --slide-out SPA148 ^
+  --output-dir experiments/spot/run_000/evaluations/spot_spa148
 ~~~
 
 Spot evaluation reports per-gene PCC and RMSE. The `compute_spot_gene_ssim` helper in `GENIST/evaluation.py` is available for display-only SSIM visualisations and is not part of the reported metrics.
