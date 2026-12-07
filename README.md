@@ -175,7 +175,7 @@ Evaluate a generated expression tensor:
 ~~~bash
 python evaluate.py ^
   --mode spot ^
-  --prediction-file experiments/spot/run_000/predictions/expression_samples_checkpoint_step_0000000_n16.pt ^
+  --prediction-file experiments/spot/run_000/predictions/expression_samples_checkpoint_step_0000000_n20.pt ^
   --data-path datasets/her2st ^
   --feature-root datasets/her2st/derived_features ^
   --gene-order-file genes_ordered_top200_regnetwork.txt ^
@@ -348,7 +348,7 @@ python sample.py ^
 
 python evaluate.py ^
   --mode single_cell ^
-  --prediction-file experiments/single_cell/run_000/predictions/expression_samples_checkpoint_step_0000000_n16.pt ^
+  --prediction-file experiments/single_cell/run_000/predictions/expression_samples_checkpoint_step_0000000_n20.pt ^
   --data-path datasets/single_cell/<sample_id> ^
   --feature-root datasets/single_cell/<sample_id>/derived_features ^
   --gene-order-file genes_selected.txt ^
