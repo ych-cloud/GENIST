@@ -328,7 +328,8 @@ python train.py ^
   --fold 1 ^
   --slide-name <sample_id> ^
   --experiment-root experiments ^
-  --device cuda:0
+  --device cuda:0 ^
+  --global-batch-size 256
 ~~~
 
 The sample and evaluation commands use the same data paths and fold:
@@ -344,7 +345,8 @@ python sample.py ^
   --split val ^
   --slide-name <sample_id> ^
   --output-dir experiments/single_cell/run_000/predictions ^
-  --device cuda:0
+  --device cuda:0 ^
+  --sampling-batch-size 256
 
 python evaluate.py ^
   --mode single_cell ^
